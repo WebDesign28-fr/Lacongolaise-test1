@@ -1,0 +1,35 @@
+==========================================================
+  PHOTOS — La Congolaise  ✅ TOUT EST EN PLACE
+==========================================================
+
+Les 10 photos sont installées et s'affichent sur le site :
+
+  hero-blois.jpg               =  Vue de Blois (grande image d'accueil)
+  interieur.jpg                =  Intérieur du restaurant (le bar)
+  plat-poisson-braise.jpg      =  Poisson braisé + alloco
+  plat-moambe-riz.jpg          =  Poulet à la moambé + riz
+  plat-poisson-sauce-manioc.jpg=  Poisson en sauce + manioc
+  plat-cabri-manioc.jpg        =  Cabri sauce + manioc
+  plat-poulet-braise.jpg       =  Poulet braisé (bol kraft)
+  plat-brochettes-alloco.jpg   =  Brochettes de bœuf + alloco
+  plat-ailes-poulet.jpg        =  Ailes de poulet frites
+  plat-saka-saka-combo.jpg     =  Combo saka-saka + riz + poulet + plantain
+
+----------------------------------------------------------
+POUR REMPLACER UNE PHOTO PLUS TARD
+----------------------------------------------------------
+Dépose simplement une nouvelle image dans ce dossier "images/"
+en gardant EXACTEMENT le même nom de fichier (en .jpg).
+Recharge la page : la nouvelle photo apparaît.
+
+Note : les photos iPhone (.HEIC) ne s'affichent pas sur le web.
+Si tu en ajoutes une, convertis-la d'abord en .jpg
+(sur Mac : ouvre la photo dans Aperçu > Fichier > Exporter > JPEG).
+
+----------------------------------------------------------
+TES PHOTOS D'ORIGINE (pleine résolution)
+----------------------------------------------------------
+Elles sont conservées dans le dossier "assets:images:" (créé par
+mégarde avec des deux-points). Tu peux le supprimer si tu veux,
+les versions web sont déjà ici dans "images/".
+==========================================================

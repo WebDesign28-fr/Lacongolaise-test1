@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Congolaise — Restaurant congolais à Blois</title>
+  <meta name="description" content="La Congolaise — Cuisine congolaise authentique au cœur de Blois. Poisson braisé, poulet à la moambé, saka-saka, brochettes & alloco. Sur place, à emporter ou en livraison. Réservez votre table." />
+  <meta name="keywords" content="restaurant congolais Blois, cuisine africaine Blois, La Congolaise, poisson braisé, moambé, saka-saka, alloco, Blois 41000" />
+
+  <meta property="og:title" content="La Congolaise — Restaurant congolais à Blois" />
+  <meta property="og:description" content="Cuisine congolaise authentique au cœur de Blois. Sur place, à emporter ou en livraison." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="header" id="header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="La Congolaise — accueil">
+        <span class="brand-text">La&nbsp;Congolaise</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav-link">Accueil</a>
+        <a href="#apropos" class="nav-link">Le Restaurant</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#galerie" class="nav-link">Galerie</a>
+        <a href="#avis" class="nav-link">Avis</a>
+        <a href="#infos" class="nav-link">Infos</a>
+        <a href="#reservation" class="nav-link nav-faim">Je commande</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <img class="splash splash--hero" src="images/splash-yellow.svg" alt="" aria-hidden="true" />
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="chip">🇨🇩 🇨🇬 Cuisine congolaise authentique · Blois</span>
+        <h1 class="hero-title">La Congolaise,<br />voyage culinaire <span class="hl-yellow">au Congo</span> en plein cœur de la Loire.</h1>
+        <p class="hero-sub">Poisson capitaine, ntaba grillée, saka-saka, brochettes &amp; alloco — des recettes élaborées avec amour.</p>
+        <div class="hero-actions">
+          <a href="#reservation" class="btn btn-yellow">Réserver une table</a>
+          <a href="#menu" class="btn btn-dark">Voir le menu</a>
+        </div>
+        <div class="hero-rating">
+          <span class="stars">★★★★★</span>
+          <strong>4,8/5</strong> · 31 avis Google · <span class="muted">Sur place · À emporter · Livraison</span>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-photo">
+          <img class="ph" data-label="Blois — photo héro" src="images/hero-blois.jpg" alt="Blois, vallée de la Loire" />
+          <span class="hero-caption">📍 Situé dans le centre-ville de Blois</span>
+        </div>
+        <span class="hero-stamp">Fait maison</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BANDE JAUNE : SERVICES + PHOTOS ============ -->
+  <section class="band-yellow">
+    <div class="container">
+      <h2 class="band-title">Pour déguster <span class="mark">La Congolaise</span></h2>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <svg class="service-ico" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 22h32l-3 34a4 4 0 0 1-4 4H23a4 4 0 0 1-4-4L16 22Z"/>
+            <path d="M24 22v-4a8 8 0 0 1 16 0v4"/>
+            <path d="M26 34h12"/>
+          </svg>
+          <h3 class="hl-mark">À emporter</h3>
+          <p>Commandez par téléphone et venez récupérer votre repas tout chaud, prêt à savourer chez vous.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-ico" viewBox="0 0 72 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="16" cy="46" r="11"/>
+            <circle cx="55" cy="46" r="11"/>
+            <path d="M16 46 31 24h13"/>
+            <path d="M31 24l9 22"/>
+            <path d="M40 24h9l3 8"/>
+            <path d="M44 18h8"/>
+          </svg>
+          <h3 class="hl-mark">Livraison</h3>
+          <p>Nous livrons vos plats préférés directement chez vous, à Blois et dans les alentours.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-ico" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M32 6c11 0 20 8.5 20 19 0 14-20 33-20 33S12 39 12 25C12 14.5 21 6 32 6Z"/>
+            <circle cx="32" cy="25" r="7"/>
+          </svg>
+          <h3 class="hl-mark">Sur place</h3>
+          <p>Installez-vous dans notre salle cosy et conviviale, un verre au bar, pour un vrai moment de partage.</p>
+        </article>
+      </div>
+
+      <div class="band-cta">
+        <a href="#reservation" class="btn btn-dark btn-lg">Commander / Réserver</a>
+      </div>
+    </div>
+
+    <!-- bande photos verticales -->
+    <div class="photo-strip">
+      <figure class="strip-item"><img class="ph" data-label="Poisson braisé + alloco" src="images/plat-poisson-braise.jpg" alt="Poisson braisé et alloco" /></figure>
+      <figure class="strip-item"><img class="ph" data-label="Ailes de poulet" src="images/plat-ailes-poulet.jpg" alt="Ailes de poulet frites" /></figure>
+      <figure class="strip-item"><img class="ph" data-label="Cabri + manioc" src="images/plat-cabri-manioc.jpg" alt="Cabri en sauce et manioc" /></figure>
+      <figure class="strip-item"><img class="ph" data-label="Brochettes + alloco" src="images/plat-brochettes-alloco.jpg" alt="Brochettes de bœuf et alloco" /></figure>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Notre Carte</span>
+        <h2 class="section-title">La <span class="hl-yellow">Carte</span></h2>
+        <p class="section-lead">Service du mardi au dimanche · cuisine congolaise authentique, faite maison.</p>
+      </div>
+
+      <!-- Incontournables (photos) -->
+      <h3 class="menu-subtitle">Les incontournables</h3>
+      <div class="menu-grid menu-grid--4">
+        <article class="dish">
+          <div class="dish-img"><img class="ph" data-label="Poisson Capitaine" src="images/plat-poisson-braise.jpg" alt="Poisson capitaine grillé avec alloco" /></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Poisson Capitaine</h3><span class="dish-price">16€</span></div>
+            <p>Capitaine grillé à la braise, oignons &amp; citron vert, servi avec alloco.</p>
+            <span class="dish-tag">Poisson</span>
+          </div>
+        </article>
+
+        <article class="dish dish--star">
+          <div class="dish-img"><img class="ph" data-label="Riz Saka Poulet" src="images/plat-saka-saka-combo.jpg" alt="Riz saka poulet" /></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Riz Saka Poulet</h3><span class="dish-price">16€</span></div>
+            <p>Feuilles de manioc écrasées (saka) marinées aux épices du pays, riz &amp; poulet.</p>
+            <span class="dish-tag dish-tag-star">⭐ Signature</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish-img"><img class="ph" data-label="Brochette de viande" src="images/plat-brochettes-alloco.jpg" alt="Brochette de viande avec alloco" /></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Brochette de viande</h3><span class="dish-price">12€</span></div>
+            <p>Viande marinée aux herbes de Provence, intercalée de poivrons, servie avec alloco.</p>
+            <span class="dish-tag">Viande</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish-img"><img class="ph" data-label="Ailes de poulet" src="images/plat-ailes-poulet.jpg" alt="Ailes de poulet grillées" /></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Ailes de poulet</h3><span class="dish-price">12€</span></div>
+            <p>Ailes grillées croustillantes, relevées et savoureuses. Idéal à partager.</p>
+            <span class="dish-tag">À partager</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Carte complète filtrable -->
+      <h3 class="menu-subtitle">La carte complète</h3>
+      <div class="carte-filters" id="carteFilters">
+        <button class="filter active" data-filter="all">Tout</button>
+        <button class="filter" data-filter="viandes">Viandes</button>
+        <button class="filter" data-filter="poissons">Poissons</button>
+        <button class="filter" data-filter="plats">Plats</button>
+        <button class="filter" data-filter="accompagnements">Accompagnements</button>
+        <button class="filter" data-filter="boissons">Boissons</button>
+      </div>
+
+      <div class="carte-list">
+        <div class="carte-cat" data-cat="viandes">
+          <h4 class="carte-cat-title">🥩 Viandes</h4>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Brochette de viande</span><span class="ci-dots"></span><span class="ci-price">12€</span></div>
+            <p class="ci-desc">Morceaux de viande marinés aux herbes de Provence, intercalés avec des poivrons.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Ntaba grillée</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Viande de chèvre grillée à la braise, juteuse et épicée.</p>
+          </div>
+        </div>
+
+        <div class="carte-cat" data-cat="poissons">
+          <h4 class="carte-cat-title">🐟 Poissons</h4>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Poisson salé</span><span class="ci-dots"></span><span class="ci-price">14€</span></div>
+            <p class="ci-desc">Morue préparée à la congolaise.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Poisson Capitaine</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Grillé ou en sauce.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Poisson Chat (Ngolo)</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Braisé ou en bouillon.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Liboké de poisson</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Poisson mariné et cuit dans des feuilles de bananier, agrémenté de tomates, d'oignons et de piments.</p>
+          </div>
+        </div>
+
+        <div class="carte-cat" data-cat="plats">
+          <h4 class="carte-cat-title">🍛 Plats</h4>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Poulet Mayo</span><span class="ci-dots"></span><span class="ci-price">12€</span></div>
+            <p class="ci-desc">Morceaux de poulet braisé mélangés à une sauce mayonnaise épicée.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Riz Saka Poulet</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Feuilles de manioc écrasées, marinées aux épices du pays.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Ailes de poulet</span><span class="ci-dots"></span><span class="ci-price">12€</span></div>
+            <p class="ci-desc">Ailes grillées croustillantes, relevées et savoureuses.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Riz Poulet Yassa</span><span class="ci-dots"></span><span class="ci-price">12€</span></div>
+            <p class="ci-desc">Poulet tendre dans une sauce moutarde épaisse aux oignons et olives.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Le N'Gok</span><span class="ci-dots"></span><span class="ci-price">14€</span></div>
+            <p class="ci-desc">Bœuf sauté à base de poivrons, oignons et d'épices.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Bouillant</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Viande mijotée à base d'oignons, poivrons et d'épices.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Attiéké poulet</span><span class="ci-dots"></span><span class="ci-price">16€</span></div>
+            <p class="ci-desc">Semoule de manioc fermentée (attiéké) + poulet grillé, frit ou braisé.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Attiéké poisson</span><span class="ci-dots"></span><span class="ci-price">18€</span></div>
+            <p class="ci-desc">Semoule de manioc fermentée (attiéké) + poisson grillé, frit ou braisé.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Thieb poulet</span><span class="ci-dots"></span><span class="ci-price">15€</span></div>
+            <p class="ci-desc">Riz parfumé, poulet doré, légumes mijotés et sauce tomate épicée.</p>
+          </div>
+          <div class="carte-item">
+            <div class="ci-head"><span class="ci-name">Foutou Banane</span><span class="ci-dots"></span><span class="ci-price">15€</span></div>
+            <p class="ci-desc">Pâte moelleuse à base de bananes plantains pilées, parfois mêlées à l'igname.</p>
+          </div>
+        </div>
+
+        <div class="carte-cat" data-cat="accompagnements">
+          <h4 class="carte-cat-title">🍚 Accompagnements <span class="cat-note">(en supplément)</span></h4>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Riz blanc</span><span class="ci-dots"></span><span class="ci-price">+2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Manioc (Kwanga)</span><span class="ci-dots"></span><span class="ci-price">+2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Bananes (Aloko)</span><span class="ci-dots"></span><span class="ci-price">+2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Saka</span><span class="ci-dots"></span><span class="ci-price">+4€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Attiéké</span><span class="ci-dots"></span><span class="ci-price">+4€</span></div></div>
+        </div>
+
+        <div class="carte-cat" data-cat="boissons">
+          <h4 class="carte-cat-title">🥤 Boissons</h4>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Perrier</span><span class="ci-dots"></span><span class="ci-price">3€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Sirop</span><span class="ci-dots"></span><span class="ci-price">2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Jus de Bissap</span><span class="ci-dots"></span><span class="ci-price">2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Jus de Gingembre</span><span class="ci-dots"></span><span class="ci-price">2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Canette soda</span><span class="ci-dots"></span><span class="ci-price">2€</span></div></div>
+          <div class="carte-item"><div class="ci-head"><span class="ci-name">Bière</span><span class="ci-dots"></span><span class="ci-price">5€</span></div></div>
+        </div>
+      </div>
+
+      <p class="menu-note">🌶️ Sauce piquante maison disponible · 🍴 Accompagnements en supplément · Carte susceptible d'évoluer.</p>
+    </div>
+  </section>
+
+  <!-- ============ PLAT À L'HONNEUR (section noire) ============ -->
+  <section class="feature">
+    <img class="splash splash--feat-1" src="images/splash-yellow.svg" alt="" aria-hidden="true" />
+    <img class="splash splash--feat-2" src="images/splash-yellow.svg" alt="" aria-hidden="true" />
+    <div class="container feature-grid">
+      <div class="feature-media">
+        <img class="ph" data-label="Le Mafé" src="images/plat-moambe-riz.jpg" alt="Mafé, sauce à l'arachide, servi avec du riz" />
+      </div>
+      <div class="feature-text">
+        <h2 class="feature-title">Le <span class="hl-yellow">Mafé</span></h2>
+        <p>Un grand classique de la cuisine africaine : viande mijotée longuement dans une onctueuse sauce à l'arachide, servie avec un riz parfumé. Riche, doux et réconfortant — un vrai voyage dans l'assiette.</p>
+        <p class="feature-quote">« Un festival de saveurs dans chaque bouchée ! »</p>
+        <a href="#reservation" class="btn btn-yellow">Je réserve ma table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ À PROPOS ============ -->
+  <section class="about" id="apropos">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img class="ph" data-label="Intérieur du restaurant" src="images/interieur.jpg" alt="Intérieur du restaurant La Congolaise à Blois" />
+        <span class="about-badge">🇨🇩 🇨🇬</span>
+      </div>
+      <div class="about-text">
+        <span class="eyebrow">Le Restaurant</span>
+        <h2 class="section-title">Une table congolaise <span class="hl-yellow">chaleureuse</span> à Blois</h2>
+        <p>
+          Niché au 2 Rue Pierre de Ronsard, <strong>La Congolaise</strong> vous accueille dans une ambiance
+          casual, cosy et tranquille. Notre cuisine met à l'honneur les classiques de la gastronomie
+          congolaise : poissons braisés, sauces mijotées, viandes grillées et accompagnements généreux.
+        </p>
+        <ul class="about-tags">
+          <li>🪑 Ambiance casual &amp; cosy</li>
+          <li>🍷 Bar · bière &amp; vin</li>
+          <li>🅿️ Parking gratuit</li>
+          <li>💳 CB &amp; cartes acceptées</li>
+          <li>👨‍👩‍👧 Service à table</li>
+          <li>🎉 Réservations &amp; traiteur</li>
+        </ul>
+        <a href="#reservation" class="btn btn-yellow">Réserver une table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIE ============ -->
+  <section class="gallery" id="galerie">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">En images</span>
+        <h2 class="section-title">La <span class="hl-yellow">Galerie</span></h2>
+        <p class="section-lead">Un aperçu de nos plats et de notre ambiance.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="gallery-item"><img class="ph" data-label="Poisson braisé + alloco" src="images/plat-poisson-braise.jpg" alt="Poisson braisé et alloco" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Brochettes + alloco" src="images/plat-brochettes-alloco.jpg" alt="Brochettes de bœuf et alloco" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Cabri + manioc" src="images/plat-cabri-manioc.jpg" alt="Cabri en sauce et manioc" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Poulet à la Moambé" src="images/plat-moambe-riz.jpg" alt="Poulet à la moambé et riz" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Ailes de poulet" src="images/plat-ailes-poulet.jpg" alt="Ailes de poulet frites" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Poulet braisé" src="images/plat-poulet-braise.jpg" alt="Poulet braisé" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Poisson en sauce + manioc" src="images/plat-poisson-sauce-manioc.jpg" alt="Poisson en sauce et manioc" /></figure>
+        <figure class="gallery-item"><img class="ph" data-label="Saka-Saka combo" src="images/plat-saka-saka-combo.jpg" alt="Saka-saka, riz, poulet et plantain" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AVIS (bande jaune) ============ -->
+  <section class="reviews" id="avis">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow dark">Ils ont aimé</span>
+        <h2 class="section-title">Avis de nos <span class="mark">clients</span></h2>
+        <div class="reviews-score">
+          <span class="stars big">★★★★★</span>
+          <strong>4,8</strong>/5 · <span>31 avis Google</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <blockquote class="review">
+          <div class="stars">★★★★★</div>
+          <p>« Une cuisine excellente et authentique, et un restaurant très propre. Une vraie pépite. »</p>
+          <footer>— Olivier Colas</footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="stars">★★★★★</div>
+          <p>« Cuisine délicieuse et service adorable. Je reviendrai sans hésiter lors de mon prochain passage à Blois. »</p>
+          <footer>— Gordon Trang</footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="stars">★★★★★</div>
+          <p>« Cuisine congolaise authentique, des portions généreuses et un vrai bon moment. Une adresse à découvrir. »</p>
+          <footer>— Client Google</footer>
+        </blockquote>
+      </div>
+
+      <div class="reviews-cta">
+        <a href="https://www.google.com/maps/search/?api=1&query=La+Congolaise+Blois" target="_blank" rel="noopener" class="btn btn-dark">Voir tous les avis sur Google</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INFOS PRATIQUES ============ -->
+  <section class="infos" id="infos">
+    <div class="container infos-grid">
+      <div class="infos-col">
+        <span class="eyebrow">Infos pratiques</span>
+        <h2 class="section-title">Nos <span class="hl-yellow">horaires</span></h2>
+        <table class="hours" id="hoursTable">
+          <tr data-day="1"><th>Lundi</th><td class="closed">Fermé</td></tr>
+          <tr data-day="2"><th>Mardi</th><td>17h30 – 00h00</td></tr>
+          <tr data-day="3"><th>Mercredi</th><td>17h30 – 00h00</td></tr>
+          <tr data-day="4"><th>Jeudi</th><td>12h30 – 15h30 &nbsp;·&nbsp; 17h30 – 00h00</td></tr>
+          <tr data-day="5"><th>Vendredi</th><td>12h30 – 15h30 &nbsp;·&nbsp; 17h30 – 00h00</td></tr>
+          <tr data-day="6"><th>Samedi</th><td>12h30 – 15h30 &nbsp;·&nbsp; 17h30 – 00h00</td></tr>
+          <tr data-day="0"><th>Dimanche</th><td>12h30 – 15h30 &nbsp;·&nbsp; 17h30 – 00h00</td></tr>
+        </table>
+
+        <div class="infos-contact">
+          <p>📍 <a href="https://www.google.com/maps/search/?api=1&query=La+Congolaise+2+Rue+Pierre+de+Ronsard+41000+Blois" target="_blank" rel="noopener">2 Rue Pierre de Ronsard, 41000 Blois</a></p>
+          <p>📞 <a href="tel:+33988458789">09 88 45 87 89</a></p>
+          <p>💶 Compter 10€ à 20€ par personne</p>
+        </div>
+      </div>
+
+      <div class="infos-col">
+        <div class="map-wrap">
+          <iframe
+            title="Carte — La Congolaise, Blois (OpenStreetMap, sans cookies)"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=1.3130676%2C47.5829805%2C1.3230676%2C47.5879805&amp;layer=mapnik&amp;marker=47.5854805%2C1.3180676"
+            loading="lazy"></iframe>
+        </div>
+        <div class="map-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=La+Congolaise+2+Rue+Pierre+de+Ronsard+41000+Blois" target="_blank" rel="noopener" class="btn btn-dark btn-block">📍 Itinéraire — voir sur Google Maps</a>
+          <p class="map-note">🍃 Carte OpenStreetMap, sans cookie ni traceur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RÉSERVATION (section noire) ============ -->
+  <section class="reserve" id="reservation">
+    <img class="splash splash--res" src="images/splash-yellow.svg" alt="" aria-hidden="true" />
+    <div class="container reserve-inner">
+      <div class="section-head center">
+        <span class="eyebrow light">Réservation &amp; Contact</span>
+        <h2 class="section-title light">Réservez votre <span class="hl-yellow">table</span></h2>
+        <p class="section-lead light">Laissez-nous un message : nous vous recontactons rapidement pour confirmer. Pour une demande urgente, appelez le <a href="tel:+33988458789">09 88 45 87 89</a>.</p>
+      </div>
+
+      <!-- 👉 Remplace l'URL d'action par ton lien Formspree (https://formspree.io/f/XXXXXXXX) -->
+      <form class="reserve-form" id="reserveForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <label>Nom complet*
+            <input type="text" name="nom" required placeholder="Votre nom" />
+          </label>
+          <label>Téléphone*
+            <input type="tel" name="telephone" required placeholder="06 00 00 00 00" />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Email
+            <input type="email" name="email" placeholder="vous@email.com" />
+          </label>
+          <label>Nombre de personnes*
+            <input type="number" name="personnes" min="1" max="30" required placeholder="2" />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Date*
+            <input type="date" name="date" required />
+          </label>
+          <label>Heure*
+            <input type="time" name="heure" required />
+          </label>
+        </div>
+        <label>Message (optionnel)
+          <textarea name="message" rows="3" placeholder="Allergies, occasion spéciale, demande particulière…"></textarea>
+        </label>
+        <input type="hidden" name="_subject" value="Nouvelle demande de réservation — La Congolaise" />
+        <button type="submit" class="btn btn-yellow btn-block">Envoyer ma demande</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#hero" class="brand footer-brand">
+          <span class="brand-text">La Congolaise</span>
+        </a>
+        <p>Cuisine congolaise authentique au cœur de Blois. Sur place, à emporter ou en livraison.</p>
+        <div class="footer-rating">⭐ 4,8/5 · 31 avis Google</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#apropos">Le Restaurant</a>
+        <a href="#menu">Menu</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#avis">Avis</a>
+        <a href="#reservation">Réserver</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>2 Rue Pierre de Ronsard<br />41000 Blois</p>
+        <p><a href="tel:+33988458789">09 88 45 87 89</a></p>
+        <p>Sur place · À emporter · Livraison</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Horaires</h4>
+        <p class="footer-hours">
+          Lun : Fermé<br />
+          Mar–Mer : 17h30–00h00<br />
+          Jeu–Dim : 12h30–15h30 · 17h30–00h00
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="year"></span> La Congolaise — Blois. Tous droits réservés.</span>
+        <span class="footer-tag">#LaCongolaise 🇨🇩 🇨🇬</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#reservation" class="fab">Je commande</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
